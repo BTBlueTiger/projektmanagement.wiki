@@ -85,28 +85,33 @@ Darf nicht leer sein, Datentyp String, Name des Moduls.
 
 Nicht unbedingt verpflichtend(?), Datentyp String, Beschreibung zum Modul.
 
-### weekday (wird sehr wahrscheinlich geändert / ausgelagert)
+### weekday 
 
+(wird sehr wahrscheinlich geändert / ausgelagert)
 Darf nicht leer sein, Datentyp String, Wochentag an dem das Modul stattfindet.
 
-### startingtime (wird sehr wahrscheinlich geändert / ausgelagert)
+### startingtime 
 
+(wird sehr wahrscheinlich geändert / ausgelagert)
 Darf nicht leer sein, Datentyp time, Uhrzeit wann das Modul startet.
 
-### length (wird sehr wahrscheinlich geändert / ausgelagert)
+### length 
 
+(wird sehr wahrscheinlich geändert / ausgelagert)
 Darf nicht leer sein, Datentyp Float(?), Länge der Veranstaltung.
 
 ### active
 
 Darf nicht leer sein, Datentyp Integer (in boolean form?), Gibt an ob ein Modul Aktiv ist.
 
-### dependencies (wird sehr wahrscheinlich geändert / ausgelagert)
+### dependencies 
 
+(wird sehr wahrscheinlich geändert / ausgelagert)
 Datentyp String, Abhängigkeiten die erfüllt sein müssen, dass das Modul aktiv wird.
 
-### tags (wird sehr wahrscheinlich geändert / ausgelagert)
+### tags 
 
+(wird sehr wahrscheinlich geändert / ausgelagert)
 Datentyp String, Tags zum filtern nach Modulen.
 
 # Erläuterungen Beziehungen

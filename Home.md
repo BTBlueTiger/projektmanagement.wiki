@@ -21,3 +21,7 @@ Ein kleines Feature gerade in hybriden oder online Phasen oder Zeit wären Zoom 
 Wie in vielen Bereichen soll die FAQ eine Hilfestellung bieten, in Bezug auf Fragen, die fast jedem mal aufkommen oder die einen jeden an der 
 Fachhochschule interessieren könnten.
 Es soll auch möglich sein Fragen einzureichen, die zu Beginn noch oder im Grundgerüst von einem Berechtigten zu den FAQ hinzugefügt werden können.
+
+## Use Case 
+
+![Simple Use Case](https://cdn.discordapp.com/attachments/912075722452009013/912075742014222336/unknown.png)

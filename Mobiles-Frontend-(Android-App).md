@@ -76,3 +76,14 @@ Hier werden alle wichtigen Informationen zu einem Kurs angezeigt.
 
 Hier werden, wie in der Vorschau, alle wöchentlichen Termine angezeigt. Hier kommt später eine schönere Kalender-Ansicht hin.
 Weiter unten gibt es eine "Roadmap". Dort werden alle wichtigen Termine aufgelistet. Falls für alle Kalenderwochen Termine vorhanden sind, wird die aktuelle Kalenderwoche markiert. Alle Termine sind ausklappbar und zeigen weitere Informationen, wie zum Beispiel eine kurze Beschreibung oder ein Link zu einer ILIAS-Aufgabe.
+
+### Mockup des FAQ-Bereichs
+
+Neben der Modulliste gibt es noch einen FAQ-Bereich. Diesen erreicht man, indem man unten in der Navigationsleiste auf die FAQ-Schaltfläche tippt.
+Hier findet man am Anfang der Seite ein Inhaltsverzeichnis aller Fragen und Antworten. Weiter unten sind alle Fragen und Antworten aufgelistet, wie in dem ersten Bild zu sehen ist. Das Inhaltsverzeichnis besteht aus Kategorien und den Fragen. Jede Frage ist einer Kategorie zugeordnet. Tippt man auf eine Kategorie, wird sie aufgeklappt und die Fragen in dieser Kategorie werden aufgelistet. Tippt man auf eine der erschienenen Fragen, wird die App automatisch soweit nach unten scrollen, bis man die Frage erreicht hat. Unter der Frage steht dann ein Antworttext. Man könnte überlegen, anstatt nach unten zu scrollen auch eine neue Seite zu öffnen, in der die Frage angezeigt wird. Das würde die Seite übersichtlicher machen, wenn es zu viele Fragen gibt.
+
+Tippt man oben auf die "Frage einreichen"-Schaltfläche, gelangt man zu dem Formular, mit welchen man eine neue Frage einreichen kann. Das Formular ist ziemlich selbsterklärend.
+Wenn man auf "Einreichen" tippt, wird die Frage für Administratoren sichtbar. Administratoren haben eine Liste der eingereichten Fragen und überprüfen diese regelmäßig. Wenn sie der Meinung sind, dann eine Frage in das FAQ aufgenommen werden kann, können sie diese Frage ggf. abändern und dann in das FAQ mit aufnehmen. Fragen, die nicht aufgenommen werden sollen, können von den Administratoren gelöscht werden.
+
+![Bild des FAQ-Bereichs](https://cdn.discordapp.com/attachments/570719032651808790/911963592906133524/faq1.png)
+![Bild des Einreichformulars für FAQ](https://cdn.discordapp.com/attachments/570719032651808790/911963595217182750/faq2.png)

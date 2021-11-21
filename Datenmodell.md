@@ -55,7 +55,7 @@ Darf nicht leer sein, Datentyp String, Frage der FAQ.
 
 ### answer
 
-Darf nicht leer sein, Datentyp String, Antwort auf die Frage.
+Datentyp String, Antwort auf die Frage.
 
 ### categorie
 

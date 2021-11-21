@@ -9,7 +9,9 @@ Das UI befindet sich im Moment in Entwicklung, aber erste Vorlagen wurden schon 
 
 ## Struktur
 
-*TODO: Struktur hinzufügen*
+Dieses Diagramm stellt die Navigation in der App dar. Informationen zu den einzelnen Komponenten gibt es weiter unten auf dieser Seite.
+
+![Diagramm der UI-Struktur](https://cdn.discordapp.com/attachments/570719032651808790/911982076931227668/ui_structure.png)
 
 ## Themes
 

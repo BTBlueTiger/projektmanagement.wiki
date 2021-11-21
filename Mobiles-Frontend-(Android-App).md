@@ -85,5 +85,5 @@ Hier findet man am Anfang der Seite ein Inhaltsverzeichnis aller Fragen und Antw
 Tippt man oben auf die "Frage einreichen"-Schaltfläche, gelangt man zu dem Formular, mit welchen man eine neue Frage einreichen kann. Das Formular ist ziemlich selbsterklärend.
 Wenn man auf "Einreichen" tippt, wird die Frage für Administratoren sichtbar. Administratoren haben eine Liste der eingereichten Fragen und überprüfen diese regelmäßig. Wenn sie der Meinung sind, dann eine Frage in das FAQ aufgenommen werden kann, können sie diese Frage ggf. abändern und dann in das FAQ mit aufnehmen. Fragen, die nicht aufgenommen werden sollen, können von den Administratoren gelöscht werden.
 
-![Bild des FAQ-Bereichs](https://cdn.discordapp.com/attachments/570719032651808790/911963592906133524/faq1.png)
-![Bild des Einreichformulars für FAQ](https://cdn.discordapp.com/attachments/570719032651808790/911963595217182750/faq2.png)
+![Bild des FAQ-Bereichs](https://cdn.discordapp.com/attachments/570719032651808790/911968790269538334/faq1.png)
+![Bild des Einreichformulars für FAQ](https://cdn.discordapp.com/attachments/570719032651808790/911968790915448912/faq2.png)

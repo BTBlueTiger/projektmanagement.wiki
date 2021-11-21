@@ -15,3 +15,9 @@ Etwas wie Java wird man hiergegen wohl kaum brauchen, Mathematik wohl schon.
 Anders sieht es aus im Modul Projektmanagement. Hier sollte man textanalytisch denken können und am besten schon einmal mit höheren Sprachen wie Java und einem zugehörigen Framework gearbeitet haben.
 
 Ein kleines Feature gerade in hybriden oder online Phasen oder Zeit wären Zoom Links mit einzubauen.
+
+## FAQ
+
+Wie in vielen Bereichen soll die FAQ eine Hilfestellung bieten, in Bezug auf Fragen, die fast jedem mal aufkommen oder die einen jeden an der 
+Fachhochschule interessieren könnten.
+Es soll auch möglich sein Fragen einzureichen, die zu Beginn noch oder im Grundgerüst von einem Berechtigten zu den FAQ hinzugefügt werden können.

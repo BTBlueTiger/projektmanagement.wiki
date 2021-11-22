@@ -18,9 +18,9 @@ Ein kleines Feature gerade in hybriden oder online Phasen oder Zeit wären Zoom 
 
 ## FAQ
 
-Wie in vielen Bereichen soll die FAQ eine Hilfestellung bieten, in Bezug auf Fragen, die fast jedem mal aufkommen oder die einen jeden an der 
+Wie in vielen Bereichen soll die FAQ eine Hilfestellung bieten, in Bezug auf Fragen, die fast jedem einmal aufkommen oder die einen jeden an der 
 Fachhochschule interessieren könnten.
-Es soll auch möglich sein Fragen einzureichen, die zu Beginn noch oder im Grundgerüst von einem Berechtigten zu den FAQ hinzugefügt werden können.
+Es soll auch möglich sein Fragen einzureichen, die zu Beginn noch, oder im Grundgerüst, von einem Berechtigten zu den FAQ hinzugefügt werden können.
 
 ## Use Case 
 

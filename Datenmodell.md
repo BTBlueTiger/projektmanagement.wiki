@@ -1,7 +1,7 @@
 In diesem Wiki-Eintrag finden Sie eine Darstellung des konzeptuellen Datenmodells in Form eines Entity-Relationship-Diagramms. Anzumerken ist, dass die hier aufzufindenden Illustrationen möglicherweise noch von den Front-End-Mockups abweichen können, da diese getrennt voneinander entwickelt werden und eine Synchronisation erst nach gegenseitiges Mentoring geschehen kann.
 
 # Das Datenmodell
-![FH-Guide ER-Diagramm](https://i.ibb.co/2vF94PD/FH-Guide-ER-6.png)
+![FH-Guide ER-Diagramm](https://i.ibb.co/mtLT4vT/FH-Guide-ER-7.png)
 
 # <a name="attributes"></a>Erläuterungen Attribute
 
@@ -201,9 +201,9 @@ Ein Account kann beliebig viele FAQ-Beiträge erstellen, während ein FAQ-Beitra
 
 Ein Account kann beliebig viele Bewertungen erstellen. Eine Bewertung kommt immer von genau einem Account. Fremdschlüssel liegt somit im Rating.
 
-## Schedule - Module
+## Schedule - Course
 
-Ein Modul kann in beliebig vielen Stundenplänen auftauchen, während in einem Stundenplan auch beliebig viele Module auftauchen können. Zur Auflösung der Beziehung muss eine zusätzliche Tabelle erstellt werden, wo die ModulID und die ScheduleID als Fremdschlüssel eingetragen sind.
+Ein Kurs kann in beliebig vielen Stundenplänen auftauchen, während in einem Stundenplan auch beliebig viele Kurse auftauchen können. Zur Auflösung der Beziehung muss eine zusätzliche Tabelle erstellt werden, wo die KursID und die ScheduleID als Fremdschlüssel eingetragen sind.
 
 ## FAQ - Module
 

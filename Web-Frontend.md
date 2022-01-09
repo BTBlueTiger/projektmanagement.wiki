@@ -2,7 +2,7 @@
 
 # Mockups
 
-![Register](https://cdn.discordapp.com/attachments/908430647889109024/929767914851147786/Untitled-2.png
+![Register](https://cdn.discordapp.com/attachments/908430647889109024/929767914851147786/Untitled-2.png)
 
 ![Login](https://cdn.discordapp.com/attachments/908430647889109024/929767915853606972/Untitled-4.png)
 
